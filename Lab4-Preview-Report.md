@@ -1,8 +1,8 @@
-****Topics
+Topics
 
 * Network file systems
 
-****Network file systems
+Network file systems
 
 * Introduction
 
