@@ -8,11 +8,14 @@
 **List of software or hardware components**
 
 三軸加速器
+
 Nitrogen6x 
+
 html
+
 Javascript 
-gcc 
-等。
+
+gcc 等。
 
 **Schematic or flow diagram of your system**
 
