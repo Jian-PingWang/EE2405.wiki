@@ -31,6 +31,7 @@ Emulator是指主要透過軟體模擬硬體處理器的功能和指令系統的
 
 在這次的lab中，會使用到QEMU模擬器。而QEMU是一個可以模擬x86、x86_64、ARM、SPARC、SPARC64、PowerPC、PowerPC64、MIPS、m68k與 SH-4等處理器的open source軟體。
 QEMU是一套由Fabrice Bellard所編寫的模擬處理器的自由軟體。它與Bochs，PearPC近似，但其具有某些後兩者所不具備的特性，如高速度及跨平台的特性。經由kqemu這個開源的加速器，QEMU能模擬至接近真實電腦的速度。QEMU有兩種主要運作模式：
+
 (1)User mode模擬模式，亦即是使用者模式。QEMU能啟動那些為不同中央處理器編譯的Linux程式。而Wine及Dosemu是其主要目標。
 (2)System mode模擬模式，亦即是系統模式。QEMU能模擬整個電腦系統，包括中央處理器及其他週邊裝置。它使得為系統源代碼進行測試及除錯工作變得容易。其亦能用來在一部主機上虛擬數部不同虛擬電腦。
 
