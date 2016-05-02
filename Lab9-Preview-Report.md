@@ -12,7 +12,7 @@
 
 * Related part in our lab
 
-這次lab我們會用到Propeller BOE，是一款Propeller 八核同步多工控制器。
+這次lab我們會用到Propeller BOE，是一款Propeller 的八核同步多工控制器。
 
 The form of the original Board of Education meets the powerful function of the multicore Propeller microcontroller. A built-in set of peripherals makes it ready to support an amazing array of projects, prototypes, hands-on activities, and kits. The Propeller Board of Education is ideal for learning the basics of electronics, programming and robotics. It also simplifies advanced applications that require RF-linked communication, audio/ visual peripherals, and gigs of SD memory.
 
