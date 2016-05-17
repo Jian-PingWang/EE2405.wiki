@@ -44,7 +44,7 @@ AT命令的名稱和語法沒有統一的規範，即使模組採用相同的晶
 
 * Related parts of our lab
 
-本次實驗將會學習AT-command的使用技巧與原理。
+本次實驗將會學習AT-command的基本使用方法與原理。
 
 * Questions about the topics or our lab
 
