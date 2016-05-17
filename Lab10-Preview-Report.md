@@ -10,7 +10,7 @@
 由於馬達控制專用數位訊號處理器主要支援大型離線馬達(off-line  motor)，其成本對
 於小型馬達控制系統通常太高，這使得小型通用微控制器在多數情形下已成為小型馬達控制應用的最低成本解決方案。
 
-* Relates parts of our labs
+* Related parts of our labs
 
 本次 lab 將學習 servo control，也就是一種 programmable electric motors 的基本操作。
 
@@ -32,7 +32,7 @@ Servos are controlled by sending them a pulse of variable width. The control wir
 
 而在整個補償技術中Z軸向的矢量扮演一個非常重要的角色。要正確運用這些值，俯仰和側傾角的數字必須時刻更新。採用雙軸寬線性量程範圍、高解析度、溫漂係數低的陶瓷基體電解質感測器來測量俯仰角和側傾角，傾角數值經過電路板上的溫度感測器補償后得出的。
 
-* Relates parts of our labs
+* Related parts of our labs
 
 本次 lab 將學習 HMC5883L 的基本操作與原理。
 
