@@ -21,6 +21,7 @@ OpenCV可用於解決如下領域的問題：
 * 運動跟蹤
 * 機器人
 
+等等。
 
 * Related parts of our lab
 
