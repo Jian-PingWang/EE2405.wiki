@@ -31,6 +31,10 @@
 
 3.與 midterm project 的聯結太低。應該要在多做些功能來呼應 midterm project，比方說，在 code 計算車子走出迷宮所花的時間，再用XBee 將車子花的時間傳回板子，同時網頁上的迷宮也可以計時，最後用版子判斷誰走的快。但是，這又牽涉到迷宮終點判斷的問題，因此我沒有做這個功能。
 
+**程式碼**
+
+final_project.c
+
 展示影片
 
 https://youtu.be/FgPXdpsECVU
